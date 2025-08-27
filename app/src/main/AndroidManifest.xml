@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShuttleHub">
+        <activity
+            android:name=".ForgotPass3"
+            android:exported="false" />
+        <activity
+            android:name=".CartItem"
+            android:exported="false" />
+        <activity
+            android:name=".Shoes"
+            android:exported="false" />
+        <activity
+            android:name=".Clothes"
+            android:exported="false" />
+        <activity
+            android:name=".Userprofile"
+            android:exported="false" />
+        <activity
+            android:name=".RequestRepair"
+            android:exported="false" />
+        <activity
+            android:name=".PayMethods"
+            android:exported="false" />
+        <activity
+            android:name=".BookingForm"
+            android:exported="false" />
+        <activity
+            android:name=".CourtBook1"
+            android:exported="false" />
+        <activity
+            android:name=".Payment_success"
+            android:exported="false" />
+        <activity
+            android:name=".Cart"
+            android:exported="false" />
+        <activity
+            android:name=".Delivery"
+            android:exported="false" />
+        <activity
+            android:name=".ViewRacket"
+            android:exported="false" />
+        <activity
+            android:name=".ItemProduct"
+            android:exported="false" />
+        <activity
+            android:name=".Racket1"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPass4"
+            android:exported="false" />
+        <activity
+            android:name=".Forgotpass3"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPass2"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPass1"
+            android:exported="false" />
+        <activity
+            android:name=".AboutUs"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+        <activity
+            android:name=".Onboard3"
+            android:exported="false" />
+        <activity
+            android:name=".Launch"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Onboard1"
+            android:exported="false" />
+        <activity
+            android:name=".Onboard2"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".Signup"
+            android:exported="false" />
+    </application>
+
+</manifest>

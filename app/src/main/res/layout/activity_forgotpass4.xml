@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:padding="16dp"
+    tools:context=".ForgotPass4">
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/back_button"
+        android:padding="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/back"
+        android:scaleType="centerInside"
+        app:tint="@color/light_black" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/set_a_new_password"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="@string/create_a_new_password_ensure_it_differs_from_previous_ones_for_security"
+                android:textSize="16sp"
+                android:textColor="@color/gray_dark"
+                android:gravity="center"
+                android:layout_marginBottom="32dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/password"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/password_input"
+                android:autofillHints="Enter your new password"
+                android:background="@drawable/edittext_background"
+                android:hint="@string/enter_your_new_password"
+                android:textColorHint="@color/gray"
+                android:layout_marginBottom="24dp"
+                android:padding="20dp"
+                android:drawableStart="@drawable/baseline_person_outline_24"
+                android:drawablePadding="16dp"
+                android:drawableTint="@color/gray"
+                android:inputType="textPassword"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/confirm_password"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="8dp"
+                android:layout_marginStart="8dp"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/confirm_password_input"
+                android:autofillHints="Re-enter password"
+                android:background="@drawable/edittext_background"
+                android:hint="@string/re_enter_password"
+                android:textColorHint="@color/gray"
+                android:layout_marginBottom="32dp"
+                android:padding="20dp"
+                android:drawableStart="@drawable/baseline_person_outline_24"
+                android:drawablePadding="16dp"
+                android:drawableTint="@color/gray"
+                android:inputType="textPassword"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/update_password"
+                android:backgroundTint="@color/dark_orange"
+                android:textColor="@color/white"
+                android:padding="18dp"
+                android:textSize="18sp"
+                android:id="@+id/update_btn"
+                android:layout_marginBottom="24dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

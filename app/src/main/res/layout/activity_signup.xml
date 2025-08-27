@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:padding="16dp"
+    tools:context=".Signup">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        tools:ignore="UselessParent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:contentDescription="@string/logo"
+                android:src="@drawable/logo"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/signuptitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sign_up"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/line1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/create_an_account"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/line2"
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"
+                android:text="@string/join_shuttlehub_and_enjoy_all_the_features"
+                android:textSize="14sp"
+                android:textColor="@color/gray_dark"
+                android:gravity="center"
+                android:layout_marginBottom="32dp"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background">
+
+                <ImageView
+                    android:id="@+id/icon_person"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="20dp"
+                    android:contentDescription="@string/profile"
+                    android:src="@drawable/baseline_person_outline_24"
+                    app:tint="@color/gray" />
+
+                <EditText
+                    android:id="@+id/fullName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/icon_person"
+                    android:autofillHints="Enter your full name"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/enter_your_full_name"
+                    android:inputType="text"
+                    android:textColorHint="@color/gray"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="20dp"
+                    android:gravity="center_vertical" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background">
+
+                <ImageView
+                    android:id="@+id/icon_phone"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="20dp"
+                    android:contentDescription="@string/contact_number"
+                    android:src="@drawable/call"
+                    app:tint="@color/gray" />
+
+                <EditText
+                    android:id="@+id/mobileNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/icon_phone"
+                    android:autofillHints="Enter your contact number"
+                    android:inputType="phone"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/enter_your_mobile_number"
+                    android:textColorHint="@color/gray"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="20dp"
+                    android:gravity="center_vertical" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background">
+
+                <ImageView
+                    android:id="@+id/icon_email"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="20dp"
+                    android:contentDescription="@string/email"
+                    android:src="@drawable/email"
+                    app:tint="@color/gray" />
+
+                <EditText
+                    android:id="@+id/email"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/icon_email"
+                    android:autofillHints="Enter your email"
+                    android:inputType="textEmailAddress"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/enter_your_email"
+                    android:textColorHint="@color/gray"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="20dp"
+                    android:gravity="center_vertical" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background">
+
+                <ImageView
+                    android:id="@+id/icon_password"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="20dp"
+                    android:contentDescription="@string/password"
+                    android:src="@drawable/password"
+                    app:tint="@color/gray" />
+
+                <EditText
+                    android:id="@+id/password"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/icon_password"
+                    android:autofillHints="Enter your password"
+                    android:inputType="textPassword"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/enter_your_password"
+                    android:textColorHint="@color/gray"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="20dp"
+                    android:gravity="center_vertical" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/edittext_background">
+
+                <ImageView
+                    android:id="@+id/icon_age"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="20dp"
+                    android:contentDescription="@string/age"
+                    android:src="@drawable/age"
+                    app:tint="@color/gray" />
+
+                <EditText
+                    android:id="@+id/age"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toEndOf="@id/icon_age"
+                    android:autofillHints="Enter your age"
+                    android:inputType="number"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/enter_your_age"
+                    android:textColorHint="@color/gray"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="20dp"
+                    android:gravity="center_vertical" />
+            </RelativeLayout>
+
+            <Button
+                android:id="@+id/signup_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sign_up"
+                android:backgroundTint="@color/dark_orange"
+                android:textColor="@color/white"
+                android:padding="18dp"
+                android:textSize="18sp"
+                android:layout_marginBottom="24dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/already_have_an_account"
+                    android:textSize="14sp"
+                    android:textColor="@color/black"/>
+
+                <TextView
+                    android:id="@+id/login_link"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/login"
+                    android:textSize="14sp"
+                    android:textColor="@color/dark_orange"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>
